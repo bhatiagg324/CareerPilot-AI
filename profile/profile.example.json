@@ -1,0 +1,11 @@
+{
+  "name": "Your name",
+  "email": "",
+  "education": "",
+  "graduation_year": null,
+  "skills": [],
+  "projects": [],
+  "target_titles": ["software engineer intern", "software engineering intern", "full stack intern", "frontend intern", "backend intern", "web development intern", "ios intern", "developer intern", "software development intern"],
+  "preferred_locations": ["India", "Remote"],
+  "skill_vocabulary": ["Python", "JavaScript", "TypeScript", "React", "Node.js", "Express", "SQL", "PostgreSQL", "MySQL", "MongoDB", "Docker", "Kubernetes", "AWS", "Git", "Swift", "SwiftUI", "Java", "C++", "HTML", "CSS", "REST APIs", "Linux", "FastAPI", "Redis", "GraphQL", "CI/CD"]
+}

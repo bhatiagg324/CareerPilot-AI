@@ -1,0 +1,4 @@
+[
+  {"provider":"greenhouse", "slug":"stripe", "company":"Stripe"},
+  {"provider":"lever", "slug":"palantir", "company":"Palantir"}
+]
